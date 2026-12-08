@@ -22,3 +22,5 @@ A transient resource can reuse memory once all real consumers have finished. Gra
 **Qualification:** Dump the sorted passes and declared accesses. Enable API validation. Stress resize, frames in flight, async processing, and optional passes; compare output to a conservative reference. Validation is necessary but does not prove a graph is complete or that a barrier is inexpensive.
 
 Primary sources: [Khronos Vulkan synchronization examples](https://docs.vulkan.org/guide/latest/synchronization_examples.html) and [Direct3D 12 engineering specifications](https://microsoft.github.io/DirectX-Specs/). Related: [GPU architecture](https://github.com/kiacoder/black-engine/wiki/GPU-Architecture).
+
+See [Black Engine frame graph evidence](https://github.com/kiacoder/black-engine/wiki/Frame-Graph-Evidence) for tests of slot reuse, cache identity, and invalid graphs.

@@ -24,3 +24,4 @@
 - [GigaVoxels DP](https://github.com/kiacoder/black-engine/wiki/GigaVoxels-DP-Research-Guide)
 - [Virtual textures](https://github.com/kiacoder/black-engine/wiki/Virtual-Texturing-Research-Guide)
 - [PSSR](https://github.com/kiacoder/black-engine/wiki/PSSR-Research-Guide)
+- [Implementation evidence](https://github.com/kiacoder/black-engine/wiki/Implementation-Evidence-Guide)

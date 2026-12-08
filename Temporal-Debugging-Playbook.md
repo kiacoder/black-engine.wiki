@@ -17,3 +17,5 @@ Record direction (current→previous or previous→current), units (UV, pixels, 
 Store synchronized captures of current color, history before blend, depth, velocity, rejection mask, and final output. Compare fixed shutter/exposure first. Test paused scenes, pans, and moving objects as separate cases; some problems only appear at subpixel speeds. Report persistence across frames, not just the worst screenshot.
 
 Reference implementation and input conventions: [AMD FidelityFX temporal super-resolution manual](https://gpuopen.com/manuals/fidelityfx_sdk/techniques/super-resolution-temporal/). See [Temporal reconstruction](https://github.com/kiacoder/black-engine/wiki/Temporal-Reconstruction) and [Validation and benchmarks](https://github.com/kiacoder/black-engine/wiki/Validation-and-Benchmarks).
+
+See the [native temporal resolve fixture](https://github.com/kiacoder/black-engine/wiki/Temporal-Resolve-Evidence) for five scalar checks.
