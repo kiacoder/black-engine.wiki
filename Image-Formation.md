@@ -23,3 +23,7 @@ Reversed-Z is a coordinated choice: projection, clear value, comparison, and eve
 **Related:** [GPU architecture](https://github.com/kiacoder/black-engine/wiki/GPU-Architecture) · [Color](https://github.com/kiacoder/black-engine/wiki/Color-and-HDR) · [Validation](https://github.com/kiacoder/black-engine/wiki/Validation-and-Benchmarks)
 
 **Sources:** [Vulkan rasterization chapter](https://docs.vulkan.org/spec/latest/chapters/primsrast.html), [WebGPU specification](https://www.w3.org/TR/2026/CRD-webgpu-20261116/), [PBRT 4e](https://pbr-book.org/4ed/contents).
+
+## Next steps
+
+Continue with [Coordinate spaces](https://github.com/kiacoder/black-engine/wiki/Coordinate-Spaces), [Depth buffers](https://github.com/kiacoder/black-engine/wiki/Depth-Buffers), and the [shared-edge lab](https://github.com/kiacoder/black-engine/wiki/Lab-Shared-Edge-Rasterizer).

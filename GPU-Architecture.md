@@ -22,3 +22,7 @@ Stress two in-flight frames, resize, a shader-to-copy barrier, two subresources 
 **Related:** [Geometry](https://github.com/kiacoder/black-engine/wiki/Geometry-and-Visibility) · [Validation](https://github.com/kiacoder/black-engine/wiki/Validation-and-Benchmarks)
 
 **Sources:** [Khronos synchronization](https://docs.vulkan.org/spec/latest/chapters/synchronization.html), [D3D12 resource barriers](https://learn.microsoft.com/en-us/windows/win32/direct3d12/using-resource-barriers-to-synchronize-resource-states-in-direct3d-12), [WebGPU specification](https://www.w3.org/TR/2026/CRD-webgpu-20261116/), [Black Engine frame-graph contract](https://github.com/kiacoder/black-engine/blob/main/docs/FRAME_GRAPH_CONTRACT.md).
+
+## Next steps
+
+Continue with [GPU synchronization and frame graphs](https://github.com/kiacoder/black-engine/wiki/GPU-Synchronization-and-Frame-Graphs) and [Memory layout](https://github.com/kiacoder/black-engine/wiki/Memory-Layout-for-Graphics).

@@ -21,3 +21,7 @@ Temporal antialiasing and temporal upscaling may share inputs, but reconstructio
 **Fixture:** script pan, dolly, fast cut, alpha foliage and moving reflective object. Compare native and reconstructed outputs over the same timeline; retain both time-domain inspection and GPU/latency metrics.
 
 **Sources:** [Karis, High Quality Temporal Supersampling](https://de45xmedrsdbp.cloudfront.net/Resources/files/TemporalAA_small-59732822.pdf), [AMD FSR 2 integration manual](https://gpuopen.com/manuals/fidelityfx_sdk/techniques/super-resolution-temporal/), [Acceptance fixture proposal](https://github.com/kiacoder/black-engine/blob/main/research/27-acceptance-and-documentation-design-2026-12-01.md).
+
+## Next steps
+
+Use the [temporal debugging playbook](https://github.com/kiacoder/black-engine/wiki/Temporal-Debugging-Playbook) for minimal test scenes and input checks.

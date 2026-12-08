@@ -4,7 +4,14 @@ An independent technical reference for building and studying graphics systems: f
 
 ## Learn by building
 
-Start with [Learn computers and graphics](https://github.com/kiacoder/black-engine/wiki/Learn) for five hands-on lessons, including four offline programs. The tutorials work independently from the reference and the engine.
+Start with [Learn computers and graphics](https://github.com/kiacoder/black-engine/wiki/Learn) for nine hands-on lessons, including eight offline programs. You can run them without Black Engine.
+
+## Deeper reference
+
+- **Math and visibility:** [Coordinate spaces](https://github.com/kiacoder/black-engine/wiki/Coordinate-Spaces) and [Depth buffers](https://github.com/kiacoder/black-engine/wiki/Depth-Buffers).
+- **From bytes to frame:** [Memory layout](https://github.com/kiacoder/black-engine/wiki/Memory-Layout-for-Graphics), [GPU synchronization and frame graphs](https://github.com/kiacoder/black-engine/wiki/GPU-Synchronization-and-Frame-Graphs), and [Material import](https://github.com/kiacoder/black-engine/wiki/Material-Import-Checklist).
+- **Light and motion:** [Monte Carlo light transport](https://github.com/kiacoder/black-engine/wiki/Monte-Carlo-Light-Transport) and [Temporal debugging](https://github.com/kiacoder/black-engine/wiki/Temporal-Debugging-Playbook).
+- **Find what broke:** [Rendering bug triage](https://github.com/kiacoder/black-engine/wiki/Rendering-Bug-Triage) pairs visible symptoms with small test scenes.
 
 ## Start with a question
 
@@ -28,4 +35,4 @@ Start with [Learn computers and graphics](https://github.com/kiacoder/black-engi
 
 Reference articles explain general concepts and point to specifications, original papers and author presentations. Project findings report what was actually tested. A prototype, an accepted bounded milestone and a proposal are labeled separately. Measurements should include hardware, workload and a matching baseline; never substitute a screenshot for evidence it cannot provide.
 
-This is the first edition of a growing reference. Advanced sampling, lighting transport, 2D and production systems have starter coverage rather than comprehensive treatment. See [Contributing](https://github.com/kiacoder/black-engine/blob/main/.github/CONTRIBUTING.md) to report an error or propose an article. Third-party sources retain their terms; the wiki links to them rather than rehosting papers or slides.
+This second edition deepens geometry, GPU execution, light transport, asset import and debugging. Coverage of other topics varies by article. See [Contributing](https://github.com/kiacoder/black-engine/blob/main/.github/CONTRIBUTING.md) to report an error or propose an article. Third-party sources retain their terms; the wiki links to them rather than rehosting papers or slides.
