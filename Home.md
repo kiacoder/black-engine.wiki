@@ -4,7 +4,9 @@ An independent technical reference for building and studying graphics systems: f
 
 ## Learn by building
 
-Start with [Learn computers and graphics](https://github.com/kiacoder/black-engine/wiki/Learn) for ten hands-on lessons, including nine offline programs. You can run them without Black Engine.
+Start with [Learn computers and graphics](https://github.com/kiacoder/black-engine/wiki/Learn) for fifteen hands-on lessons and a capstone. You can run them without Black Engine.
+
+Follow the [graphics workshop](https://github.com/kiacoder/black-engine/wiki/Graphics-Workshop) for a guided sequence and a capstone that generates two reference images.
 
 ## Deeper reference
 

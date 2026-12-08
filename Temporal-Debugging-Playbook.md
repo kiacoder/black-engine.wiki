@@ -19,3 +19,5 @@ Store synchronized captures of current color, history before blend, depth, veloc
 Reference implementation and input conventions: [AMD FidelityFX temporal super-resolution manual](https://gpuopen.com/manuals/fidelityfx_sdk/techniques/super-resolution-temporal/). See [Temporal reconstruction](https://github.com/kiacoder/black-engine/wiki/Temporal-Reconstruction) and [Validation and benchmarks](https://github.com/kiacoder/black-engine/wiki/Validation-and-Benchmarks).
 
 See the [native temporal resolve fixture](https://github.com/kiacoder/black-engine/wiki/Temporal-Resolve-Evidence) for five scalar checks.
+
+Try a one-row [history rejection lab](https://github.com/kiacoder/black-engine/wiki/Lab-History-Rejection) before debugging a native frame.

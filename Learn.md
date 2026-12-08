@@ -1,6 +1,6 @@
 # Learn computers and graphics
 
-Use these as practical lessons, in order or independently. Each tutorial starts with a small experiment, gives an expected result, and ends with a change you can try. Neither Black Engine nor a GPU is needed for the nine offline code lessons. Python examples use the standard library only.
+Use these as practical lessons, in order or independently. Each tutorial starts with a small experiment, gives an expected result, and ends with a change you can try. Neither Black Engine nor a GPU is needed for the fourteen offline code lessons or the capstone. Python examples use the standard library only.
 
 | Lesson | Time | You will be able to… |
 |---|---:|---|
@@ -23,6 +23,18 @@ Use these as practical lessons, in order or independently. Each tutorial starts 
 
 - [Reproduce a virtual texture seam](https://github.com/kiacoder/black-engine/wiki/Lab-Virtual-Texture-Seam): see how an atlas can sample the wrong physical neighbor and how border texels fix it. Python, 15–25 min.
 - [Explore the research library](https://github.com/kiacoder/black-engine/wiki/Research-Library): follow Lumen, GigaVoxels DP, virtual textures and PSSR through primary sources and project experiments.
+
+## Graphics workshop: five additional labs
+
+| Lab | You will be able to… |
+|---|---|
+| [Perspective-correct UVs](https://github.com/kiacoder/black-engine/wiki/Lab-Perspective-Correct-UVs) | Predict the difference between affine and perspective-correct interpolation |
+| [Alpha-aware mipmaps](https://github.com/kiacoder/black-engine/wiki/Lab-Alpha-Aware-Mipmaps) | Keep fully transparent texels out of visible color |
+| [Fog transmittance](https://github.com/kiacoder/black-engine/wiki/Lab-Fog-Transmittance) | Check that splitting a homogeneous slab preserves the result |
+| [History rejection](https://github.com/kiacoder/black-engine/wiki/Lab-History-Rejection) | Keep valid motion history and reject a disocclusion |
+| [Pass dependency graph](https://github.com/kiacoder/black-engine/wiki/Lab-Pass-Dependency-Graph) | Schedule passes and reject a dependency cycle |
+
+The [guided graphics workshop](https://github.com/kiacoder/black-engine/wiki/Graphics-Workshop) puts these into an order and ends with a [rendered fog-wall capstone](https://github.com/kiacoder/black-engine/wiki/Workshop-Capstone-Fog-Wall).
 
 ## After the tutorials
 

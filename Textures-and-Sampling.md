@@ -19,3 +19,5 @@ Reserve modeled topology for silhouette, deformation and real geometric visibili
 Trace pixel addresses with [the row-stride lab](https://github.com/kiacoder/black-engine/wiki/Lab-Texture-Row-Stride) or inspect [graphics memory layout](https://github.com/kiacoder/black-engine/wiki/Memory-Layout-for-Graphics).
 
 Compare explicit atlas borders and hardware sparse mappings in [Virtual textures](https://github.com/kiacoder/black-engine/wiki/Virtual-Texturing-Research-Guide).
+
+Use the [alpha-aware mip lab](https://github.com/kiacoder/black-engine/wiki/Lab-Alpha-Aware-Mipmaps) to reproduce an edge color leak.

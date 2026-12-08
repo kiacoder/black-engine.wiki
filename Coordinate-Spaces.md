@@ -24,3 +24,5 @@ Given screen barycentrics λ and per-vertex values a and w, compute a = Σ(λᵢ
 **Debug loop:** Draw one point on each camera axis. Next, render a near-plane crossing and a rotated checkerboard. A sign mismatch usually appears in the axes test; wrong UV interpolation appears on the checkerboard. Continue with [Depth buffers](https://github.com/kiacoder/black-engine/wiki/Depth-Buffers) and [Shared-edge rasterizer](https://github.com/kiacoder/black-engine/wiki/Lab-Shared-Edge-Rasterizer).
 
 Primary source: [WebGPU coordinate systems](https://www.w3.org/TR/webgpu/#coordinate-systems).
+
+Test the midpoint yourself with the [perspective-correct UV lab](https://github.com/kiacoder/black-engine/wiki/Lab-Perspective-Correct-UVs).

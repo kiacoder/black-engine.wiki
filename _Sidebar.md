@@ -25,3 +25,8 @@
 - [Virtual textures](https://github.com/kiacoder/black-engine/wiki/Virtual-Texturing-Research-Guide)
 - [PSSR](https://github.com/kiacoder/black-engine/wiki/PSSR-Research-Guide)
 - [Implementation evidence](https://github.com/kiacoder/black-engine/wiki/Implementation-Evidence-Guide)
+
+## Graphics workshop
+
+- [Start the workshop](https://github.com/kiacoder/black-engine/wiki/Graphics-Workshop)
+- [Fog-wall capstone](https://github.com/kiacoder/black-engine/wiki/Workshop-Capstone-Fog-Wall)
