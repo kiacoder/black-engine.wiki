@@ -2,6 +2,8 @@
 
 This catalogue links already-public project notes. Each entry keeps the original title and evidence context. Survey, spikes, authored hypotheses, and implementation evidence are distinct. See the [research and inventions register](https://github.com/kiacoder/black-engine/wiki/Research-and-Inventions) for a curated status view.
 
+For paper-by-paper summaries, start at the [research library](https://github.com/kiacoder/black-engine/wiki/Research-Library). For the full set of tracked public Markdown, see the [public document inventory](https://github.com/kiacoder/black-engine/wiki/Public-Document-Inventory).
+
 ## Rendering foundations and technique surveys
 
 - [Real-Time Geometry Virtualization — State of the Art](https://github.com/kiacoder/black-engine/blob/main/research/01-geometry-virtualization-sota.md)

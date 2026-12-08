@@ -4,7 +4,7 @@ An independent technical reference for building and studying graphics systems: f
 
 ## Learn by building
 
-Start with [Learn computers and graphics](https://github.com/kiacoder/black-engine/wiki/Learn) for nine hands-on lessons, including eight offline programs. You can run them without Black Engine.
+Start with [Learn computers and graphics](https://github.com/kiacoder/black-engine/wiki/Learn) for ten hands-on lessons, including nine offline programs. You can run them without Black Engine.
 
 ## Deeper reference
 
@@ -24,6 +24,10 @@ Start with [Learn computers and graphics](https://github.com/kiacoder/black-engi
 | How the same principles apply to art and video | [2D and vector rendering](https://github.com/kiacoder/black-engine/wiki/2D-and-Vector-Rendering), [Animation and assets](https://github.com/kiacoder/black-engine/wiki/Animation-and-Asset-Pipelines) |
 | How to prove a change is better | [Validation and benchmarks](https://github.com/kiacoder/black-engine/wiki/Validation-and-Benchmarks), [Research record template](https://github.com/kiacoder/black-engine/wiki/Research-Record-Template) |
 
+## Research library
+
+Read the [source-by-source research guides](https://github.com/kiacoder/black-engine/wiki/Research-Library) or use the [repository research atlas](https://github.com/kiacoder/black-engine/wiki/Repository-Research-Atlas) to trace an idea from a paper to a public implementation or a dated test. The [public document inventory](https://github.com/kiacoder/black-engine/wiki/Public-Document-Inventory) indexes the original material.
+
 ## Kiacoder's work
 
 - [Research and inventions register](https://github.com/kiacoder/black-engine/wiki/Research-and-Inventions): own designs, experiments, evidence class and open questions.
@@ -35,4 +39,4 @@ Start with [Learn computers and graphics](https://github.com/kiacoder/black-engi
 
 Reference articles explain general concepts and point to specifications, original papers and author presentations. Project findings report what was actually tested. A prototype, an accepted bounded milestone and a proposal are labeled separately. Measurements should include hardware, workload and a matching baseline; never substitute a screenshot for evidence it cannot provide.
 
-This second edition deepens geometry, GPU execution, light transport, asset import and debugging. Coverage of other topics varies by article. See [Contributing](https://github.com/kiacoder/black-engine/blob/main/.github/CONTRIBUTING.md) to report an error or propose an article. Third-party sources retain their terms; the wiki links to them rather than rehosting papers or slides.
+This edition adds source-guided research, original experiment traces, and a public document inventory. Coverage of other topics varies by article. See [Contributing](https://github.com/kiacoder/black-engine/blob/main/.github/CONTRIBUTING.md) to report an error or propose an article. Third-party sources retain their terms; the wiki links to them rather than rehosting papers or slides.

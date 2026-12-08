@@ -25,3 +25,5 @@ Temporal antialiasing and temporal upscaling may share inputs, but reconstructio
 ## Next steps
 
 Use the [temporal debugging playbook](https://github.com/kiacoder/black-engine/wiki/Temporal-Debugging-Playbook) for minimal test scenes and input checks.
+
+Read the [PSSR guide](https://github.com/kiacoder/black-engine/wiki/PSSR-Research-Guide) for a dated case study in combining analytical filtering with learned decisions.

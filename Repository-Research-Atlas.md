@@ -1,0 +1,26 @@
+# Repository research atlas
+
+Black Engine's public repository contains literature notes, design proposals, source code and dated evidence. Read them in that order when investigating how a feature evolved. Start with [current public status](https://github.com/kiacoder/black-engine/blob/main/docs/CURRENT_STATUS.md) for the checked-in scope; a historical milestone title alone cannot tell you what is qualified today.
+
+| Track | Start at these public records | What not to infer |
+|---|---|---|
+| Geometry and scene submission | [Virtual geometry literature](https://github.com/kiacoder/black-engine/blob/main/research/01-geometry-virtualization-sota.md), [Black-Mesh source trace](https://github.com/kiacoder/black-engine/wiki/Black-Mesh-Research-Trace), [RHI compute contract](https://github.com/kiacoder/black-engine/blob/main/research/black-mesh-rhi-compute-contract-proposal.md) | A geometry atlas is not a proof of out-of-core streaming. |
+| Light and shadows | [Horizon evidence trace](https://github.com/kiacoder/black-engine/wiki/Black-Horizon-Research-Trace), [dynamic GI literature](https://github.com/kiacoder/black-engine/blob/main/research/02-dynamic-gi-sota.md), [shadows and terrain](https://github.com/kiacoder/black-engine/blob/main/research/09-shadows-terrain.md) | Cached shadow visibility does not provide indirect lighting. |
+| Radiance research | [DDGI reading](https://github.com/kiacoder/black-engine/blob/main/research/15-ddgi-culling.md), [radiance intervals and sparse probes](https://github.com/kiacoder/black-engine/blob/main/research/28-radiance-transport-deep-dive-2026-12-01.md) | A CPU reference or cited paper is not a native implementation. |
+| Memory and reconstruction | [Memory and upscaler review](https://github.com/kiacoder/black-engine/blob/main/research/03-memory-and-upscaling-sota.md), [Virtual textures](https://github.com/kiacoder/black-engine/wiki/Virtual-Texturing-Research-Guide), [PSSR](https://github.com/kiacoder/black-engine/wiki/PSSR-Research-Guide) | Lower sampling cost does not prove lower residency churn or lower end-to-end latency. |
+| 2D and creators | [Vector and sprite pipeline](https://github.com/kiacoder/black-engine/blob/main/research/29-2d-vector-rendering-and-sprite-pipeline-2026-12-01.md), [timeline design](https://github.com/kiacoder/black-engine/wiki/Cinematic-Time-and-Reproducible-Export), [procedural asset design](https://github.com/kiacoder/black-engine/wiki/Procedural-Asset-Validation) | Proposals and interchange examples do not imply a shipping editor. |
+| Simulation, physics and audio | [Physics survey](https://github.com/kiacoder/black-engine/blob/main/research/05-physics.md), [characters](https://github.com/kiacoder/black-engine/blob/main/research/06-characters.md), [audio and VFX](https://github.com/kiacoder/black-engine/blob/main/research/10-audio-vfx.md) | Surveys compare open questions; they establish no feature parity. |
+| Platforms and validation | [Platform planning](https://github.com/kiacoder/black-engine/blob/main/research/26-platform-production-research-2026-12-01.md), [acceptance design](https://github.com/kiacoder/black-engine/blob/main/research/27-acceptance-and-documentation-design-2026-12-01.md), [benchmark methods](https://github.com/kiacoder/black-engine/wiki/Validation-and-Benchmarks) | A fallback or design candidate is not verified on every vendor or browser. |
+
+## Look up dates and coverage
+
+- [Public document inventory](https://github.com/kiacoder/black-engine/wiki/Public-Document-Inventory) indexes tracked research, documentation and design Markdown as of this Wiki edition, including historical records. A link indicates discovery, not validation of everything in that document.
+- [Original research index](https://github.com/kiacoder/black-engine/wiki/Original-Research-Index) is the shorter editorial map. [Coverage ledger](https://github.com/kiacoder/black-engine/blob/main/research/RESEARCH_COVERAGE_2026-12-01.md) reports work recorded at its own date.
+- [Advances archive notes](https://github.com/kiacoder/black-engine/blob/main/research/17-advances-archive-catalog.md) describe the 2006–2026 course inventory and acknowledge gaps from changing archive formats. A metadata record is not a read transcript; an empty extraction is not an empty year.
+
+## Reader’s evidence checklist
+
+1. **Literature:** Record edition and page or section. Keep authors' benchmarks separate from ours.
+2. **Design:** State the problem, assumptions, alternatives, and what would make the preferred approach fail.
+3. **Source:** Use the public tree or a pinned commit. Separate a code path from its active configuration.
+4. **Validation:** Record hardware, driver, build, input, assertions and limitations. A proposed follow-up remains proposed until it runs.

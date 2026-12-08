@@ -1,6 +1,6 @@
 # Learn computers and graphics
 
-Use these as practical lessons, in order or independently. Each tutorial starts with a small experiment, gives an expected result, and ends with a change you can try. Neither Black Engine nor a GPU is needed for the eight offline code lessons. Python examples use the standard library only.
+Use these as practical lessons, in order or independently. Each tutorial starts with a small experiment, gives an expected result, and ends with a change you can try. Neither Black Engine nor a GPU is needed for the nine offline code lessons. Python examples use the standard library only.
 
 | Lesson | Time | You will be able to… |
 |---|---:|---|
@@ -18,6 +18,11 @@ Use these as practical lessons, in order or independently. Each tutorial starts 
 | [Depth precision](https://github.com/kiacoder/black-engine/wiki/Lab-Depth-Precision) | 20–30 min | Measure conventional and reversed floating-point depth precision |
 | [Importance sampling](https://github.com/kiacoder/black-engine/wiki/Lab-Importance-Sampling) | 20–30 min | Estimate the same integral with less noise |
 | [Texture row stride](https://github.com/kiacoder/black-engine/wiki/Lab-Texture-Row-Stride) | 15–25 min | Decode a padded pixel buffer and spot bad stride |
+
+### Research into practice
+
+- [Reproduce a virtual texture seam](https://github.com/kiacoder/black-engine/wiki/Lab-Virtual-Texture-Seam): see how an atlas can sample the wrong physical neighbor and how border texels fix it. Python, 15–25 min.
+- [Explore the research library](https://github.com/kiacoder/black-engine/wiki/Research-Library): follow Lumen, GigaVoxels DP, virtual textures and PSSR through primary sources and project experiments.
 
 ## After the tutorials
 

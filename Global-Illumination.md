@@ -22,3 +22,5 @@ A cache entry needs a producer revision, lifetime/validity rules and a strategy 
 ## Next steps
 
 Continue with [Monte Carlo light transport](https://github.com/kiacoder/black-engine/wiki/Monte-Carlo-Light-Transport) and [the importance-sampling exercise](https://github.com/kiacoder/black-engine/wiki/Lab-Importance-Sampling).
+
+Compare three distinct pieces of the pipeline in the [Lumen reading guide](https://github.com/kiacoder/black-engine/wiki/Lumen-Research-Guide).

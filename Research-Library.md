@@ -1,0 +1,25 @@
+# Graphics research library
+
+Use this library to follow an idea from a primary source to a Black Engine experiment. A citation establishes what a source reported; a checked-in implementation establishes that the code exists; a dated test establishes what passed on a specific fixture. None substitutes for the others.
+
+| Read | Primary evidence | What to look for |
+|---|---|---|
+| [Lumen: hybrid tracing, caches and final gather](https://github.com/kiacoder/black-engine/wiki/Lumen-Research-Guide) | SIGGRAPH 2022 course deck and notes, 199 PDF pages | Separate ray traversal, hit lighting and final gather |
+| [GigaVoxels DP: schedule work around missing bricks](https://github.com/kiacoder/black-engine/wiki/GigaVoxels-DP-Research-Guide) | ACM paper, 11 PDF pages | Cache residency, suspend/resume and GPU occupancy |
+| [Virtual textures: indirection, borders and binding](https://github.com/kiacoder/black-engine/wiki/Virtual-Texturing-Research-Guide) | HAL technical report, 14 PDF pages including archive cover | Measure steady-state sampling separately from mapping churn |
+| [PSSR: design the math around the model](https://github.com/kiacoder/black-engine/wiki/PSSR-Research-Guide) | SIGGRAPH 2026 presentation, 84 PDF pages | Separate reprojection from learned decisions and platform claims |
+| [Black-Mesh: from source geometry to an LOD frontier](https://github.com/kiacoder/black-engine/wiki/Black-Mesh-Research-Trace) | Project notes, C++ implementation and dated fixtures | Check ancestry, error, seams and submission separately |
+| [Black-Horizon: from atmosphere math to scene evidence](https://github.com/kiacoder/black-engine/wiki/Black-Horizon-Research-Trace) | Project notes, CPU reference, native shader and capture records | Validate one signal at a time; don't equate shadows, IBL and GI |
+
+## Study routes
+
+- **Rendering architecture:** [Geometry and visibility](https://github.com/kiacoder/black-engine/wiki/Geometry-and-Visibility) → [GPU synchronization](https://github.com/kiacoder/black-engine/wiki/GPU-Synchronization-and-Frame-Graphs) → [GigaVoxels DP](https://github.com/kiacoder/black-engine/wiki/GigaVoxels-DP-Research-Guide).
+- **Lighting:** [Monte Carlo light transport](https://github.com/kiacoder/black-engine/wiki/Monte-Carlo-Light-Transport) → [Lumen](https://github.com/kiacoder/black-engine/wiki/Lumen-Research-Guide) → [Black-Horizon evidence](https://github.com/kiacoder/black-engine/wiki/Black-Horizon-Research-Trace).
+- **Image quality:** [Textures and sampling](https://github.com/kiacoder/black-engine/wiki/Textures-and-Sampling) → [Virtual textures](https://github.com/kiacoder/black-engine/wiki/Virtual-Texturing-Research-Guide) → [Temporal debugging](https://github.com/kiacoder/black-engine/wiki/Temporal-Debugging-Playbook) → [PSSR](https://github.com/kiacoder/black-engine/wiki/PSSR-Research-Guide).
+- **Production, animation and tools:** [Repository research atlas](https://github.com/kiacoder/black-engine/wiki/Repository-Research-Atlas) links the project's public original records, including creative tools and profiling, not just its rasterizer.
+
+## How this reading pass was done
+
+Text was extracted across 308 PDF pages from four documents. For Lumen, the extracted material includes speaker notes. The PSSR source has speaker notes plus slide graphics; text extraction alone cannot establish details only shown in a diagram or video. Page ranges throughout this library are **one-based PDF page numbers**, not printed page numbers. Source-reported performance has not been independently reproduced here.
+
+The original papers remain the source of record; these guides explain and compare them without republishing their figures. The [original research index](https://github.com/kiacoder/black-engine/wiki/Original-Research-Index) remains available alongside the [research and inventions register](https://github.com/kiacoder/black-engine/wiki/Research-and-Inventions).

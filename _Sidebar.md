@@ -14,3 +14,13 @@
 - [Frame graphs](https://github.com/kiacoder/black-engine/wiki/GPU-Synchronization-and-Frame-Graphs)
 - [Monte Carlo transport](https://github.com/kiacoder/black-engine/wiki/Monte-Carlo-Light-Transport)
 - [Rendering bug triage](https://github.com/kiacoder/black-engine/wiki/Rendering-Bug-Triage)
+
+## Research library
+
+- [Start reading](https://github.com/kiacoder/black-engine/wiki/Research-Library)
+- [Repository research atlas](https://github.com/kiacoder/black-engine/wiki/Repository-Research-Atlas)
+- [Public document inventory](https://github.com/kiacoder/black-engine/wiki/Public-Document-Inventory)
+- [Lumen](https://github.com/kiacoder/black-engine/wiki/Lumen-Research-Guide)
+- [GigaVoxels DP](https://github.com/kiacoder/black-engine/wiki/GigaVoxels-DP-Research-Guide)
+- [Virtual textures](https://github.com/kiacoder/black-engine/wiki/Virtual-Texturing-Research-Guide)
+- [PSSR](https://github.com/kiacoder/black-engine/wiki/PSSR-Research-Guide)
