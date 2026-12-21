@@ -1,5 +1,9 @@
 # Graphics research library
 
+## Game-engine and AI authoring
+
+[AI Creator research](AI-Creator-Research) · [Unreal 5.9 playbook](Unreal-59-Research-Playbook) · [Source PDF manifest](https://github.com/kiacoder/black-engine/blob/main/docs/research/ai-production-research-papers.json).
+
 Use this library to follow an idea from a primary source to a Black Engine experiment. A citation establishes what a source reported; a checked-in implementation establishes that the code exists; a dated test establishes what passed on a specific fixture. None substitutes for the others.
 
 | Read | Primary evidence | What to look for |

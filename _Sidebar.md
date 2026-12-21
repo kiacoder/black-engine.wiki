@@ -1,5 +1,8 @@
 # Graphics & Rendering Wiki
 
+- [AI Creator research](AI-Creator-Research)
+- [Unreal 5.9 playbook](Unreal-59-Research-Playbook)
+
 - [Home](Home)
 - [Learn](Learn)
 - [Reference sources](Primary-Sources)

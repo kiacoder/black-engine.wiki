@@ -1,5 +1,7 @@
 # Animation, modeling, scene assets and cinematic timelines
 
+**Research checkpoint:** [AI Creator authoring, motion and offline-play acceptance](AI-Creator-Research). These proposals do not establish skeletal animation support.
+
 **Reference article.** An animation pipeline links source art, asset import, rig evaluation, edits, capture and delivery. A rig skeleton specifies joint relationships; a skinned mesh includes which vertices are influenced by which joints, the weights, and the bind transforms. A blend shape changes mesh attributes locally; an animation channel may instead change node transforms or morph weights over time.
 
 ## Import and runtime

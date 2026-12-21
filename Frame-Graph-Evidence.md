@@ -1,5 +1,7 @@
 # Frame graph evidence: resource lifetimes and cache identity
 
+**Research companion:** [Unreal 5.9 playbook](Unreal-59-Research-Playbook), including RDG and PSO failure lessons. These are comparison references, not renderer qualifications.
+
 [Compiler](https://github.com/kiacoder/black-engine/blob/main/engine/frame_graph.cpp) · [CPU tests](https://github.com/kiacoder/black-engine/blob/main/tests/frame_graph_tests.cpp) · [Frame-graph contract](https://github.com/kiacoder/black-engine/blob/main/docs/FRAME_GRAPH_CONTRACT.md).
 
 ## Follow one resource through a frame

@@ -1,5 +1,7 @@
 # Repository research atlas
 
+**AI and production workflows:** [AI Creator](AI-Creator-Research) · [Unreal 5.9](Unreal-59-Research-Playbook).
+
 Black Engine's public repository contains literature notes, design proposals, source code and dated evidence. Read them in that order when investigating how a feature evolved. Start with [current public status](https://github.com/kiacoder/black-engine/blob/main/docs/CURRENT_STATUS.md) for the checked-in scope; a historical milestone title alone cannot tell you what is qualified today.
 
 | Track | Start at these public records | What not to infer |

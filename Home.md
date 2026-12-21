@@ -1,5 +1,9 @@
 # Kiacoder Graphics & Rendering Wiki
 
+## Black Engine research checkpoint
+
+[AI Creator](AI-Creator-Research) · [Unreal 5.9 lessons](Unreal-59-Research-Playbook). Start with verified evidence and the proposed benchmarks; the AI Creator is not shipped.
+
 An independent technical reference for building and studying graphics systems: from the equations behind a pixel through real-time renderer architecture, asset production, and reproducible experiments. Black Engine is a worked example, not the boundary of the subject.
 
 ## Learn by building
