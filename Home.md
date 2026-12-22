@@ -1,5 +1,7 @@
 # Kiacoder Graphics & Rendering Wiki
 
+**Project history:** [Development History](Development-History) | [Full 288-commit ledger](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ENGINE_COMMIT_LEDGER_2026-12-22.md).
+
 **Batch 3:** [Expanded importer evidence and remaining full-coverage gates](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_03.md) adds sparse glTF, OBJ shading/object groups, FBX tangent/material and authored node motion, plus shared CPU JPEG. Full skeletal/morph/editable hierarchy/render/cook support remains open.
 
 **Batch 2:** [Expanded static import and full-coverage checklist](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_02.md) covers multi-part GLB/glTF/FBX/OBJ, standalone MTL, multiple glTF buffers, normalized UVs, FBX local/embedded base PNG, and validated Windows native CPU Scene ownership. Full scene/animation/material/codec/render support remains open.
