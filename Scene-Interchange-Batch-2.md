@@ -76,3 +76,7 @@ New deterministic process-level cache boundary runner exercised **90 malformed c
 4. Production-sized source corpus, platform matrices, cancellation, strict isolated hostile parsing; editor operations and runtime performance. See [production acceptance matrix](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_SCENE_INTERCHANGE_PRODUCTION_GATES.md).
 
 Do not close BAP-F004/F005/F006 merely because the expanded bounded profiles pass. Native and external bridge routes remain distinct, and production readiness notification should follow the actual gate evidence.
+
+## Scene interchange Batch 3 (2026-12-22)
+
+Batch 3 verifies bounded USD PBR maps, textured USDZ, eager payload and offset clocks, public and untouched Blender source assets and independent native material oracle. 36/36 selected engine regressions each OS; 39/39 Windows and 10/10 Linux CPU source-free package checks. USD vs independent glTF 11 of 614400 different pixels, peak one RGB intensity. All format production rows remain open. [Detailed results](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-3).

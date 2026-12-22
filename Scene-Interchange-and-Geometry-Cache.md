@@ -93,3 +93,7 @@ Batch 1 proves concrete real assets from all six requested extensions (four USD 
 ## Scene interchange Batch 2 (2026-12-22)
 
 Expanded confined USD composition/layer-only USDZ, packed PBR and mixed rigid/skinned Blender scenes, concave Alembic face partitions and sequential cook, stable-slot cache interpolation. 36/36 selected engine regressions each OS, 26/26 Windows and 7/7 Linux CPU fresh-package checks; native Windows Vulkan/D3D12 raster proof. All three production rows remain open. [Detailed results](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-2) | [Production acceptance matrix](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Production-Gates).
+
+## Scene interchange Batch 3 (2026-12-22)
+
+Batch 3 verifies bounded USD PBR maps, textured USDZ, eager payload and offset clocks, public and untouched Blender source assets and independent native material oracle. 36/36 selected engine regressions each OS; 39/39 Windows and 10/10 Linux CPU source-free package checks. USD vs independent glTF 11 of 614400 different pixels, peak one RGB intensity. All format production rows remain open. [Detailed results](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-3).

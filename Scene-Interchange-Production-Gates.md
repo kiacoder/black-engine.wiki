@@ -59,3 +59,7 @@ The Batch 2 qualification suite adds a deterministic process-level regression fo
 - [Alembic upstream source](https://github.com/alembic/alembic/tree/1.8.9/lib/Alembic): distinct schemas and property-specific sample data; storage support and geometry interpretation are separate. [Upstream reader factory](https://github.com/alembic/alembic/blob/1.8.9/lib/Alembic/AbcCoreFactory/IFactory.cpp) distinguishes archive backends.
 
 Keep this matrix updated with exact batch report links and status evidence, not blanket statements. If a necessary profile changes, record the changed requirement and owner-approved scope explicitly.
+
+## Scene interchange Batch 3 (2026-12-22)
+
+Batch 3 verifies bounded USD PBR maps, textured USDZ, eager payload and offset clocks, public and untouched Blender source assets and independent native material oracle. 36/36 selected engine regressions each OS; 39/39 Windows and 10/10 Linux CPU source-free package checks. USD vs independent glTF 11 of 614400 different pixels, peak one RGB intensity. All format production rows remain open. [Detailed results](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-3).
