@@ -7,3 +7,5 @@ The [complete development history](https://github.com/kiacoder/black-engine/blob
 [All 288 reachable commits](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ENGINE_COMMIT_LEDGER_2026-12-22.md) are listed with exact source links and original author dates as of the Dec 22 checkpoint. Commit counts do not measure hours or production readiness.
 
 [Archived handoffs](https://github.com/kiacoder/black-engine/blob/main/docs/archive/INDEX.md) | [Current status](https://github.com/kiacoder/black-engine/blob/main/docs/CURRENT_STATUS.md) | [Release gates](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ENGINE_V1_RELEASE_GATES.md)
+
+**Batch 7:** [GPU-resident animation, state graph, root translation, morph and crowd qualification](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_07.md). Direct native flat preview, portable CPU fallback and actual proof; full Scene/PBR, editable animation, full file-format and physical Linux GPU qualification remain open.

@@ -1,6 +1,6 @@
 # Skeletal Animation and Skinning
 
-The first native GLB/glTF CPU skin lane can deform a genuine authored rig from normalized four-influence weights and inverse bind matrices. The native Scene accepts successive immutable snapshots; there is no real-time GPU animation pipeline yet.
+The first native GLB/glTF CPU skin lane can deform a genuine authored rig from normalized four-influence weights and inverse bind matrices. The native Scene accepts successive immutable snapshots; this was the initial Batch 5 CPU path.
 
 ![Black Engine native CPU skin snapshots and Blender point comparison](https://github.com/kiacoder/black-engine/blob/main/docs/media/skin-deformation-comparison.png)
 
@@ -11,3 +11,9 @@ The first native GLB/glTF CPU skin lane can deform a genuine authored rig from n
 ![Native GPU skin preview](https://raw.githubusercontent.com/kiacoder/black-engine/main/docs/media/skin-live-gpu-comparison.png)
 
 [Batch 6 technical evidence and launch commands](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_06.md). Actual RTX 4060 D3D12/Vulkan, CPU/GPU deformation comparisons, looping 11-joint character, and FBX rig. Diagnostic synchronous readback and reupload, no zero-copy claim.
+
+## Batch 7: resident GPU playback, animation state graph and morphs
+
+![Native CPU/GPU animation evidence](https://raw.githubusercontent.com/kiacoder/black-engine/main/docs/media/animation-batch7-native-proof.png)
+
+[Technical evidence, limits and launch instructions](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_07.md). Native D3D12/Vulkan compute-to-vertex skinning and morph rendering, CPU fallback, local TRS crossfades, root translation extraction and actual 32-character previews. All 24 matched CPU/GPU silhouettes have 100% foreground overlap. 24/24 portable tests on Windows and Linux each; four physical GPU test cases, 26 preview runs and eight native scale cases. Full Scene/PBR/editor/cooked game and physical Linux GPU remain open.

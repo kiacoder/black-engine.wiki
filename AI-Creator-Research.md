@@ -34,3 +34,5 @@ The engine has a narrow static GLB importer and a separate headless sky settings
 Keep references and cameras fixed, but compare more than images. Measure edits that preserve unrelated state, human rework, importer outcomes and offline play. Do not select a provider or scene format before those distinctions are visible in actual results.
 
 **Batch 4:** [Native GLB/glTF transform motion](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_04.md) samples LINEAR, STEP and CUBICSPLINE CPU poses. Editable rigs, skinning, morphs, visual/cook acceptance remain open.
+
+**Batch 7:** [GPU-resident animation, state graph, root translation, morph and crowd qualification](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_07.md). Direct native flat preview, portable CPU fallback and actual proof; full Scene/PBR, editable animation, full file-format and physical Linux GPU qualification remain open.

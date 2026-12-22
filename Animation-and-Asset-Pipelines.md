@@ -31,3 +31,5 @@ For scripted video inserts, separate timing data, camera, animation, narration a
 **Sources:** [Khronos glTF 2.0](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html), [OpenTimelineIO](https://opentimelineio.readthedocs.io/en/latest/), [Kiacoder's animation research](https://github.com/kiacoder/black-engine/blob/main/research/30-creative-animation-and-generative-models-2026-12-01.md).
 
 **Batch 4:** [Native GLB/glTF transform motion](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_04.md) samples LINEAR, STEP and CUBICSPLINE CPU poses. Editable rigs, skinning, morphs, visual/cook acceptance remain open.
+
+**Batch 7:** [GPU-resident animation, state graph, root translation, morph and crowd qualification](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_07.md). Direct native flat preview, portable CPU fallback and actual proof; full Scene/PBR, editable animation, full file-format and physical Linux GPU qualification remain open.
