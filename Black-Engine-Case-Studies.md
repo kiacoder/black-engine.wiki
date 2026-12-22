@@ -13,3 +13,9 @@ In the local study, very fine shadow ranges removed more submitted geometry but 
 
 ## How to read future results
 Prefer exact render settings and an evidence link to a single result number. Distinguish original/expanded checks, current/archived fixtures, and diagnostic/accepted builds. Don't compare the Windows preview to a later local capture without explicit labels. See the [benchmark protocol](https://github.com/kiacoder/black-engine/wiki/Validation-and-Benchmarks).
+
+## Native interchange lessons and reusable qualification (2026-12-22)
+
+Asset case study: four independent real geometry exports, Blender sleeve/face/mixed FBX position oracles, Khronos Fox actual skinning, GPU bounds recovery, package draft failure and final fresh archive 58/58.
+
+[Engineering retrospective](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_ENGINEERING_LESSONS.md) | [Importer qualification playbook](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_IMPORTER_QUALIFICATION_PLAYBOOK.md) | [AI authoring transfer](https://github.com/kiacoder/black-engine/blob/main/docs/research/ASSET_IMPORT_AI_AUTHORING_TRANSFER_2026-12-22.md) | [Batch 10 evidence](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_10.md)

@@ -31,3 +31,9 @@ Compare explicit atlas borders and hardware sparse mappings in [Virtual textures
 Use the [alpha-aware mip lab](https://github.com/kiacoder/black-engine/wiki/Lab-Alpha-Aware-Mipmaps) to reproduce an edge color leak.
 
 **Batch 4:** [Native GLB/glTF transform motion](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_04.md) samples LINEAR, STEP and CUBICSPLINE CPU poses. Editable rigs, skinning, morphs, visual/cook acceptance remain open.
+
+## Native interchange lessons and reusable qualification (2026-12-22)
+
+Shared PNG/JPEG decoder paths have explicit bounds and semantics, not full-format qualification. Next image/container family must independently verify channels, alpha, encoding, UV/sample behavior, mipmaps, GPU upload and packaged runtime.
+
+[Engineering retrospective](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_ENGINEERING_LESSONS.md) | [Importer qualification playbook](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_IMPORTER_QUALIFICATION_PLAYBOOK.md) | [AI authoring transfer](https://github.com/kiacoder/black-engine/blob/main/docs/research/ASSET_IMPORT_AI_AUTHORING_TRANSFER_2026-12-22.md) | [Batch 10 evidence](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_10.md)

@@ -56,3 +56,9 @@ For paper-by-paper summaries, start at the [research library](https://github.com
 - [Black-Mesh GPU Spike D — GPU hierarchy culling and indexed-indirect rendering](https://github.com/kiacoder/black-engine/blob/main/research/black-mesh-spike-d-gpu-driven-culling.md)
 
 Source measurements and experiment packages remain in their original locations. This index does not publish private notes, copied papers, or unreviewed local inventions.
+
+## Native interchange lessons and reusable qualification (2026-12-22)
+
+New applied native importer research synthesis and acceptance template connect source semantics, implementation contracts, developer experience, production evidence and remaining scope.
+
+[Engineering retrospective](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_ENGINEERING_LESSONS.md) | [Importer qualification playbook](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_IMPORTER_QUALIFICATION_PLAYBOOK.md) | [AI authoring transfer](https://github.com/kiacoder/black-engine/blob/main/docs/research/ASSET_IMPORT_AI_AUTHORING_TRANSFER_2026-12-22.md) | [Batch 10 evidence](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_10.md)

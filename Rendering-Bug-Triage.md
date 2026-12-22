@@ -20,3 +20,9 @@ A single screenshot rarely establishes a cause. First collect a small reproducti
 **Evidence rule:** Keep visual and timing acceptance separate. Repeated, matched measurements can support a performance claim. A beautiful screenshot cannot tell you whether frame pacing improved. An empty diff in a debug buffer cannot tell you the GPU executed less work.
 
 Example to try: [Shared-edge rasterizer](https://github.com/kiacoder/black-engine/wiki/Lab-Shared-Edge-Rasterizer). Tools and reporting: [GPU capture tutorial](https://github.com/kiacoder/black-engine/wiki/Tutorial-GPU-Frame-Capture), [Research record template](https://github.com/kiacoder/black-engine/wiki/Research-Record-Template), and [Khronos's Vulkan profiling and synchronization example](https://docs.vulkan.org/samples/latest/samples/performance/pipeline_barriers/README.html).
+
+## Native interchange lessons and reusable qualification (2026-12-22)
+
+Batch 7 Vulkan clip-Y mismatch and Batch 10 missing Fox normals were caught by actual raster evidence, not CPU import success. Cold D3D12 shader startup timeouts were isolated from steady-state rendering. Keep matched capture and failing baseline.
+
+[Engineering retrospective](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_ENGINEERING_LESSONS.md) | [Importer qualification playbook](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_IMPORTER_QUALIFICATION_PLAYBOOK.md) | [AI authoring transfer](https://github.com/kiacoder/black-engine/blob/main/docs/research/ASSET_IMPORT_AI_AUTHORING_TRANSFER_2026-12-22.md) | [Batch 10 evidence](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_10.md)

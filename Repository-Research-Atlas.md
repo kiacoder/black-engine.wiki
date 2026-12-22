@@ -28,3 +28,9 @@ Black Engine's public repository contains literature notes, design proposals, so
 4. **Validation:** Record hardware, driver, build, input, assertions and limitations. A proposed follow-up remains proposed until it runs.
 
 Start with the [implementation evidence guide](https://github.com/kiacoder/black-engine/wiki/Implementation-Evidence-Guide) to compare dated research with code and fresh test results.
+
+## Native interchange lessons and reusable qualification (2026-12-22)
+
+Read retrospective for source contracts, chronology, negative tests and methods; playbook for next format; AI transfer for research-to-implementation benchmark design.
+
+[Engineering retrospective](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_ENGINEERING_LESSONS.md) | [Importer qualification playbook](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_IMPORTER_QUALIFICATION_PLAYBOOK.md) | [AI authoring transfer](https://github.com/kiacoder/black-engine/blob/main/docs/research/ASSET_IMPORT_AI_AUTHORING_TRANSFER_2026-12-22.md) | [Batch 10 evidence](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_10.md)

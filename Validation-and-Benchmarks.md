@@ -20,3 +20,9 @@ CPU wall-clock, GPU timestamp intervals and displayed frame cadence answer diffe
 Reproduce on an immutable reference. For image differences, retain a mask and at least one matched control. Compare scene-linear buffers before display transforms, then inspect temporal sequences. Isolate causes in the cheapest reliable order: geometry, visibility, direct light, indirect light, display. A numerical mask is a symptom, not automatically a root cause. Freeze acceptance thresholds before fixes; any changed test definition needs an explicit rationale and old/new results.
 
 **Sources:** [NVIDIA Nsight GPU Trace reference](https://docs.nvidia.com/nsight-graphics/UserGuide/gpu-trace-overview.html), [Black Engine acceptance fixture design](https://github.com/kiacoder/black-engine/blob/main/research/27-acceptance-and-documentation-design-2026-12-01.md), [Renderer Foundations v4 experiment](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ENGINE_RENDERER_FOUNDATIONS_V4.md).
+
+## Native interchange lessons and reusable qualification (2026-12-22)
+
+Batch 10 final 58/58 fresh package, 18/18 native, 33/33 portable CPU each OS and both hosted workflows; independent fixture licensing and bit/position/pixel comparisons. Avoid summing overlapping regression suites as unique tests.
+
+[Engineering retrospective](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_ENGINEERING_LESSONS.md) | [Importer qualification playbook](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_IMPORTER_QUALIFICATION_PLAYBOOK.md) | [AI authoring transfer](https://github.com/kiacoder/black-engine/blob/main/docs/research/ASSET_IMPORT_AI_AUTHORING_TRANSFER_2026-12-22.md) | [Batch 10 evidence](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_10.md)

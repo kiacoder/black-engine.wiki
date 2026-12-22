@@ -365,3 +365,9 @@ A navigation index of public Markdown as of this wiki revision. Start with the [
 - [⬛ BLACK ENGINE — FULL PROJECT BRIEFING](https://github.com/kiacoder/black-engine/blob/main/docs/archive/snapshots/PROJECT_BRIEFING-2026-11-13.md)
 - [Benchmark data — provenance and correctness](https://github.com/kiacoder/black-engine/blob/main/docs/benchmarks/README.md)
 - [Black Engine](https://github.com/kiacoder/black-engine/blob/main/docs/index.md)
+
+## Native interchange lessons and reusable qualification (2026-12-22)
+
+New editorial additions (2026-12-22): three detailed living documents and their wiki mirrors, indexed here without changing historical inventory counts.
+
+[Engineering retrospective](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_ENGINEERING_LESSONS.md) | [Importer qualification playbook](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_IMPORTER_QUALIFICATION_PLAYBOOK.md) | [AI authoring transfer](https://github.com/kiacoder/black-engine/blob/main/docs/research/ASSET_IMPORT_AI_AUTHORING_TRANSFER_2026-12-22.md) | [Batch 10 evidence](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_10.md)
