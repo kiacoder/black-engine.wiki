@@ -1,5 +1,7 @@
 # Texture sampling, mipmaps, and material inputs
 
+**Implemented Batch 1:** [Essential 3D interchange](https://github.com/kiacoder/black-engine/wiki/Essential-3D-Interchange) documents the tested Windows/Linux static CPU subset for GLB/glTF, FBX and OBJ/MTL; full visual/editor/runtime gates remain open.
+
 **Future texture formats:** [Black Asset Pipeline](https://github.com/kiacoder/black-engine/wiki/Black-Asset-Pipeline) tracks LDR/HDR, GPU containers/compression, layered/vector sources and CPU decode/transcode fallback.
 
 **Reference article.** A texture filter estimates an average over the footprint of a screen sample in texture space. Bilinear filtering interpolates neighboring texels at one mip level. Trilinear filtering blends between the corresponding two levels. Anisotropic filtering attempts to use a footprint that better approximates an elongated view, such as a road receding toward the horizon. Increasing texture resolution cannot cure an incorrect footprint.

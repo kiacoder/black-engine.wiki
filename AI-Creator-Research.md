@@ -1,5 +1,7 @@
 # Black Engine AI Creator research
 
+**Implemented Batch 1:** [Essential 3D interchange](https://github.com/kiacoder/black-engine/wiki/Essential-3D-Interchange) documents the tested Windows/Linux static CPU subset for GLB/glTF, FBX and OBJ/MTL; full visual/editor/runtime gates remain open.
+
 **AI asset handoff:** [Black Asset Pipeline](https://github.com/kiacoder/black-engine/wiki/Black-Asset-Pipeline) records future formats. AI and editor share validated import preview, commit, undo and diagnostics.
 
 **Authoring workflow:** [Camera blocking and native capture](https://github.com/kiacoder/black-engine/wiki/Camera-Blocking-and-Native-Capture).

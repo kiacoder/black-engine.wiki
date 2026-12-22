@@ -1,5 +1,7 @@
 # Animation, modeling, scene assets and cinematic timelines
 
+**Implemented Batch 1:** [Essential 3D interchange](https://github.com/kiacoder/black-engine/wiki/Essential-3D-Interchange) documents the tested Windows/Linux static CPU subset for GLB/glTF, FBX and OBJ/MTL; full visual/editor/runtime gates remain open.
+
 **Selected future formats:** [Black Asset Pipeline](https://github.com/kiacoder/black-engine/wiki/Black-Asset-Pipeline). Scene, skeleton, morph and cache semantics are qualified separately from static meshes.
 
 **Shot production:** [Camera blocking and native capture](https://github.com/kiacoder/black-engine/wiki/Camera-Blocking-and-Native-Capture). Motion authoring and capture validation are independent of skeletal runtime readiness.

@@ -1,5 +1,7 @@
 # Material import: color, tangents, and glTF
 
+**Implemented Batch 1:** [Essential 3D interchange](https://github.com/kiacoder/black-engine/wiki/Essential-3D-Interchange) documents the tested Windows/Linux static CPU subset for GLB/glTF, FBX and OBJ/MTL; full visual/editor/runtime gates remain open.
+
 **Future material formats:** [Black Asset Pipeline](https://github.com/kiacoder/black-engine/wiki/Black-Asset-Pipeline) tracks glTF/MTL, USD networks, MaterialX, Substance and MDL with explicit limits.
 
 A recognizable model loading with the wrong lighting is still a broken import. Test decoded inputs as well as beauty renders. This checklist describes glTF core metallic-roughness materials; extension features require their own support checks.

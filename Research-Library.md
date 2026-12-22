@@ -1,5 +1,7 @@
 # Graphics research library
 
+**Implemented Batch 1:** [Essential 3D interchange](https://github.com/kiacoder/black-engine/wiki/Essential-3D-Interchange) documents the tested Windows/Linux static CPU subset for GLB/glTF, FBX and OBJ/MTL; full visual/editor/runtime gates remain open.
+
 **Import research:** [Black Asset Pipeline](https://github.com/kiacoder/black-engine/wiki/Black-Asset-Pipeline) organizes selected future formats, sources and platform gates.
 
 **Authoring evidence guide:** [Scene handoff and capture evidence](https://github.com/kiacoder/black-engine/wiki/Scene-Handoff-and-Capture-Evidence).
