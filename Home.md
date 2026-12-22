@@ -1,5 +1,7 @@
 # Kiacoder Graphics & Rendering Wiki
 
+**Batch 5:** [Skeletal Animation and Skinning](Skeletal-Animation-and-Skinning) adds native GLB/glTF CPU deformation verified against Blender; FBX skeletal, GPU, editor and morph support remain open.
+
 **Project history:** [Development History](Development-History) | [Full 288-commit ledger](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ENGINE_COMMIT_LEDGER_2026-12-22.md).
 
 **Batch 3:** [Expanded importer evidence and remaining full-coverage gates](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_03.md) adds sparse glTF, OBJ shading/object groups, FBX tangent/material and authored node motion, plus shared CPU JPEG. Full skeletal/morph/editable hierarchy/render/cook support remains open.
