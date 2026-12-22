@@ -96,3 +96,7 @@ Windows 39/39 fresh ZIP checks: nine native CPU headless assets, two raw-source 
 The next planned batch is Blender source-scene fidelity and Linux host authoring. Beyond that, additional Alembic schemas and streaming, isolation, performance, editor workflows and final cross-platform corpus qualification remain. OpenUSD still needs broad shader and transform semantics, general color-space conversion, multi-UV, smooth tangent generation/reference, more composition/schema coverage including skel/instances/curves, edit/reimport, full external real assets, native SDK strategy and untrusted-worker isolation. Production-format rows remain unchecked.
 
 **Next batch:** [Blender source-scene fidelity](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-4).
+
+## Blender 5.3 stable qualification (2026-12-22)
+
+Blender 5.3.0 stable and 5.2.2 LTS are qualified for the declared mesh/PBR/armature/evaluated modifier route on Windows and WSL. 32/32 actual source-to-host matrix cases each platform, 24 accepted + 8 precise downgrade refusals; earlier 5.2 source works unchanged on 5.3. All eight real 5.3 fixtures have identical GLB/BCHAR payloads across OS; 57/57 Windows and 15/15 CPU Linux package checks pass. Other source semantics and security/reimport remain open. [Full compatibility matrix](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Blender-53).

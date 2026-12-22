@@ -97,3 +97,7 @@ BAP-F004 OpenUSD, F005 Blender and F006 Alembic remain open. The next planned ba
 ## Blender 5.3 compatibility target (2026-12-22)
 
 Blender 5.3.0 released 2026-11-10 ([official Blender 5.3 release](https://www.blender.org/releases/5-3/)). Track it as an explicit second compatibility target alongside 5.2 LTS (including newer maintenance builds). The tested pin remains 5.2.2 d13f752e3b9c; do not broaden the file-header/host allowlist without testing actual 5.3-created raw and compressed files, re-exported geometry/PBR/multi-rig fidelity, malformed refusals and source-free outcomes on Windows and Linux. New 5.3 scene types (including Gaussian splats) need a separate explicit semantic lane, not silent mesh substitution.
+
+## Blender 5.3 stable qualification (2026-12-22)
+
+Blender 5.3.0 stable and 5.2.2 LTS are qualified for the declared mesh/PBR/armature/evaluated modifier route on Windows and WSL. 32/32 actual source-to-host matrix cases each platform, 24 accepted + 8 precise downgrade refusals; earlier 5.2 source works unchanged on 5.3. All eight real 5.3 fixtures have identical GLB/BCHAR payloads across OS; 57/57 Windows and 15/15 CPU Linux package checks pass. Other source semantics and security/reimport remain open. [Full compatibility matrix](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Blender-53).

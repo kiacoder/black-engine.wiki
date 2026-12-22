@@ -41,3 +41,5 @@
 - [Essential 3D interchange](https://github.com/kiacoder/black-engine/wiki/Essential-3D-Interchange)
 
 - [Scene Interchange Batch 4](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-4)
+
+- [Blender 5.3 stable qualification](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Blender-53)
