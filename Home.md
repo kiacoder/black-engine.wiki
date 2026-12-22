@@ -1,5 +1,7 @@
 # Kiacoder Graphics & Rendering Wiki
 
+**Batch 6:** [Native FBX rig, GPU skinning and playback](Skeletal-Animation-and-Skinning), verified on RTX 4060 for D3D12/Vulkan with synchronous readback. Full renderer/editor qualification remains open.
+
 **Batch 5:** [Skeletal Animation and Skinning](Skeletal-Animation-and-Skinning) adds native GLB/glTF CPU deformation verified against Blender; FBX skeletal, GPU, editor and morph support remain open.
 
 **Project history:** [Development History](Development-History) | [Full 288-commit ledger](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ENGINE_COMMIT_LEDGER_2026-12-22.md).

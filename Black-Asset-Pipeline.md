@@ -1,5 +1,7 @@
 # Black Asset Pipeline
 
+**Batch 6:** [Native FBX rig, GPU skinning and playback](Skeletal-Animation-and-Skinning), verified on RTX 4060 for D3D12/Vulkan with synchronous readback. Full renderer/editor qualification remains open.
+
 **Batch 5:** [Skeletal Animation and Skinning](Skeletal-Animation-and-Skinning) adds native GLB/glTF CPU deformation verified against Blender; FBX skeletal, GPU, editor and morph support remain open.
 
 **Batch 3:** [Expanded importer evidence and remaining full-coverage gates](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_03.md) adds sparse glTF, OBJ shading/object groups, FBX tangent/material and authored node motion, plus shared CPU JPEG. Full skeletal/morph/editable hierarchy/render/cook support remains open.
