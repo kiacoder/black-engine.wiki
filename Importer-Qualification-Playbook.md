@@ -132,3 +132,7 @@ Expanded confined USD composition/layer-only USDZ, packed PBR and mixed rigid/sk
 ## Scene interchange Batch 3 (2026-12-22)
 
 Batch 3 verifies bounded USD PBR maps, textured USDZ, eager payload and offset clocks, public and untouched Blender source assets and independent native material oracle. 36/36 selected engine regressions each OS; 39/39 Windows and 10/10 Linux CPU source-free package checks. USD vs independent glTF 11 of 614400 different pixels, peak one RGB intensity. All format production rows remain open. [Detailed results](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-3).
+
+## Scene interchange Batch 4 (2026-12-22)
+
+Batch 4 verified the real Blender 5.2.2 host on Windows and WSL Linux, explicitly opted-in Zstd compressed source files, bounded evaluated Mirror/Array/Triangulate chains and independent rig palettes. All three new GLB/native assets byte-identical across OS; max Blender/native geometry error 0.36 micrometres. 36/36 native, 16/16 portable and 28 real host checks per OS; 57/57 Windows and 15/15 Linux CPU fresh package checks. F005 remains open for broader semantics, hostile source isolation, editor/reimport and physical Linux GPU. [Detailed Batch 4 results](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-4).

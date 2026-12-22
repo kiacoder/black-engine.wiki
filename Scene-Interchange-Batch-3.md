@@ -81,7 +81,7 @@ python tools/usd_import_bridge.py tests/assets/interchange_usd/textures/stage_te
 python tools/cook_geometry_cache.py new-usd/manifest.json --cache-exe path/to/black_geometry_cache --output usd.bgcache
 python tests/geometry_cache_material_oracle.py --cache-exe path/to/black_geometry_cache --output new-proof --usd-cache usd.bgcache
 ~~~
-- CI includes all new tests and actual native cook/play using pinned Python versions on Windows MSVC and Linux GCC/Clang. Batch 2 prior hosted results [scene SDK workflow](https://github.com/kiacoder/black-engine/actions/runs/51111585871), [Windows](https://github.com/kiacoder/black-engine/actions/runs/51111585900) and [Linux](https://github.com/kiacoder/black-engine/actions/runs/51111585935) all passed. Batch 3 hosted outcomes pending at publication.
+- CI includes all new tests and actual native cook/play using pinned Python versions on Windows MSVC and Linux GCC/Clang. Batch 2 prior hosted results [scene SDK workflow](https://github.com/kiacoder/black-engine/actions/runs/51111585871), [Windows](https://github.com/kiacoder/black-engine/actions/runs/51111585900) and [Linux](https://github.com/kiacoder/black-engine/actions/runs/51111585935) all passed. Batch 3 hosted outcomes subsequently passed: [scene SDK workflow](https://github.com/kiacoder/black-engine/actions/runs/51115524859), [Windows](https://github.com/kiacoder/black-engine/actions/runs/51115524928) and [Linux](https://github.com/kiacoder/black-engine/actions/runs/51115525096).
 
 ## 6.1 Fresh runtime package and capture evidence
 
@@ -94,3 +94,5 @@ Windows 39/39 fresh ZIP checks: nine native CPU headless assets, two raw-source 
 ## 7. Remaining production gates
 
 The next planned batch is Blender source-scene fidelity and Linux host authoring. Beyond that, additional Alembic schemas and streaming, isolation, performance, editor workflows and final cross-platform corpus qualification remain. OpenUSD still needs broad shader and transform semantics, general color-space conversion, multi-UV, smooth tangent generation/reference, more composition/schema coverage including skel/instances/curves, edit/reimport, full external real assets, native SDK strategy and untrusted-worker isolation. Production-format rows remain unchecked.
+
+**Next batch:** [Blender source-scene fidelity](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-4).

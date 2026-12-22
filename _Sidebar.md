@@ -39,3 +39,5 @@
 - [Fog-wall capstone](https://github.com/kiacoder/black-engine/wiki/Workshop-Capstone-Fog-Wall)
 
 - [Essential 3D interchange](https://github.com/kiacoder/black-engine/wiki/Essential-3D-Interchange)
+
+- [Scene Interchange Batch 4](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-4)
