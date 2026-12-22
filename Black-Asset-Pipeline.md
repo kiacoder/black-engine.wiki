@@ -1,5 +1,7 @@
 # Black Asset Pipeline
 
+**Batch 2:** [Expanded static import and full-coverage checklist](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_02.md) covers multi-part GLB/glTF/FBX/OBJ, standalone MTL, multiple glTF buffers, normalized UVs, FBX local/embedded base PNG, and validated Windows native CPU Scene ownership. Full scene/animation/material/codec/render support remains open.
+
 **Implemented Batch 1:** [Essential 3D interchange](https://github.com/kiacoder/black-engine/wiki/Essential-3D-Interchange) documents the tested Windows/Linux static CPU subset for GLB/glTF, FBX and OBJ/MTL; full visual/editor/runtime gates remain open.
 
 The owner selected all 98 format/capability entries for future Black Engine development. The [canonical roadmap](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_PIPELINE_ROADMAP.md) assigns each BAP-F ID and acceptance milestone; ten shared foundation tasks cover registry, adapters, portable representations, bounded import, transactions, Windows/Linux tests and AI/editor use.

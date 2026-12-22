@@ -1,5 +1,7 @@
 # Kiacoder Graphics & Rendering Wiki
 
+**Batch 2:** [Expanded static import and full-coverage checklist](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_02.md) covers multi-part GLB/glTF/FBX/OBJ, standalone MTL, multiple glTF buffers, normalized UVs, FBX local/embedded base PNG, and validated Windows native CPU Scene ownership. Full scene/animation/material/codec/render support remains open.
+
 **Implemented Batch 1:** [Essential 3D interchange](https://github.com/kiacoder/black-engine/wiki/Essential-3D-Interchange) documents the tested Windows/Linux static CPU subset for GLB/glTF, FBX and OBJ/MTL; full visual/editor/runtime gates remain open.
 
 **Asset interoperability:** [Black Asset Pipeline](https://github.com/kiacoder/black-engine/wiki/Black-Asset-Pipeline) links the 98 selected targets and cross-platform roadmap.
