@@ -1,5 +1,9 @@
 # Black Engine AI Creator research
 
+**AI asset handoff:** [Black Asset Pipeline](https://github.com/kiacoder/black-engine/wiki/Black-Asset-Pipeline) records future formats. AI and editor share validated import preview, commit, undo and diagnostics.
+
+**Authoring workflow:** [Camera blocking and native capture](https://github.com/kiacoder/black-engine/wiki/Camera-Blocking-and-Native-Capture).
+
 Black Engine is researching editable, testable 3D authoring from text, images and audio. There is no integrated AI Creator, multimodal provider, or shipped AI runtime in this checkpoint.
 
 ## Start here

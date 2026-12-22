@@ -1,5 +1,9 @@
 # Kiacoder Graphics & Rendering Wiki
 
+**Asset interoperability:** [Black Asset Pipeline](https://github.com/kiacoder/black-engine/wiki/Black-Asset-Pipeline) links the 98 selected targets and cross-platform roadmap.
+
+**Cinematics:** [Camera blocking and native capture](https://github.com/kiacoder/black-engine/wiki/Camera-Blocking-and-Native-Capture).
+
 ## Black Engine research checkpoint
 
 [AI Creator](AI-Creator-Research) · [Unreal 5.9 lessons](Unreal-59-Research-Playbook). Start with verified evidence and the proposed benchmarks; the AI Creator is not shipped.

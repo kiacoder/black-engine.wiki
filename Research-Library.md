@@ -1,5 +1,11 @@
 # Graphics research library
 
+**Import research:** [Black Asset Pipeline](https://github.com/kiacoder/black-engine/wiki/Black-Asset-Pipeline) organizes selected future formats, sources and platform gates.
+
+**Authoring evidence guide:** [Scene handoff and capture evidence](https://github.com/kiacoder/black-engine/wiki/Scene-Handoff-and-Capture-Evidence).
+
+**Cinematic authoring:** [Camera blocking and native capture](https://github.com/kiacoder/black-engine/wiki/Camera-Blocking-and-Native-Capture).
+
 ## Game-engine and AI authoring
 
 [AI Creator research](AI-Creator-Research) · [Unreal 5.9 playbook](Unreal-59-Research-Playbook) · [Source PDF manifest](https://github.com/kiacoder/black-engine/blob/main/docs/research/ai-production-research-papers.json).
