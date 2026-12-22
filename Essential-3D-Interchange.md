@@ -1,5 +1,7 @@
 # Essential 3D interchange
 
+**Batch 3:** [Expanded importer evidence and remaining full-coverage gates](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_03.md) adds sparse glTF, OBJ shading/object groups, FBX tangent/material and authored node motion, plus shared CPU JPEG. Full skeletal/morph/editable hierarchy/render/cook support remains open.
+
 **Batch 2:** [Expanded static import and full-coverage checklist](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_02.md) covers multi-part GLB/glTF/FBX/OBJ, standalone MTL, multiple glTF buffers, normalized UVs, FBX local/embedded base PNG, and validated Windows native CPU Scene ownership. Full scene/animation/material/codec/render support remains open.
 
 [Batch 1 technical report](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_01.md) records the first Windows and Linux CPU-proven static import slice: GLB 2.0, textual glTF 2.0, binary/ASCII FBX and OBJ with MTL. `black_asset_inspect` is the command-line validation entry point. The four Blender exports of one quad each produce 4 vertices, 2 triangles, 4 normals and 4 UVs with matched 2 x 1 m bounds. MTL remains a dependent material file rather than geometry.
