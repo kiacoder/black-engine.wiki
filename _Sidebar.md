@@ -45,3 +45,4 @@
 - [Blender 5.3 stable qualification](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Blender-53)
 
 - [Scene Interchange Batch 5](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-5)
+- [Scene interchange Batch 6](Scene-Interchange-Batch-6)

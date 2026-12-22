@@ -109,3 +109,7 @@ Blender 5.3.0 stable and 5.2.2 LTS are qualified for the declared mesh/PBR/armat
 ## Scene interchange Batch 5 (2026-12-22)
 
 Batch 5 verifies native animated inherited Alembic visibility/property clocks, explicit v2 mixed zero-part visibility frames, single-frame bounded disk streaming with validated ranges, and genuine 5.3 DCC archive data. On a 64 MiB archive peak process memory fell about 89.6% Windows/82.4% Linux with exact replay hashes. 73/73 Windows and 23/23 Linux CPU fresh-package checks; real native GPU visible/empty/reappearance matched independently staged floor-only reference. Blender exporter hidden-frame timing discrepancy is documented explicitly. All production rows remain open. [Detailed Batch 5 evidence](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-5).
+
+## Scene interchange Batch 6 (2026-12-22)
+
+Batch 6 adds bounded worker launch/cancellation, strict Linux isolation for self-contained USD and native Alembic, explicitly refused unsupported strict routes, upgraded Pillow 13.0.0, libjpeg-turbo 3.2.2 and Alembic 1.8.13, malformed-file and exact cooked replay verification. Blender 5.2.2/5.3.0 remains verified in trusted authoring mode; actual strict Blender background startup is not qualified. The Windows worker is not an OS filesystem/network sandbox. All three production rows stay open for security/platform, semantic coverage, reimport and final release gates. [Batch 6 evidence](Scene-Interchange-Batch-6).
