@@ -122,3 +122,7 @@ Batch 4 verified the real Blender 5.2.2 host on Windows and WSL Linux, explicitl
 ## Blender 5.3 stable qualification (2026-12-22)
 
 Blender 5.3.0 stable and 5.2.2 LTS are qualified for the declared mesh/PBR/armature/evaluated modifier route on Windows and WSL. 32/32 actual source-to-host matrix cases each platform, 24 accepted + 8 precise downgrade refusals; earlier 5.2 source works unchanged on 5.3. All eight real 5.3 fixtures have identical GLB/BCHAR payloads across OS; 57/57 Windows and 15/15 CPU Linux package checks pass. Other source semantics and security/reimport remain open. [Full compatibility matrix](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Blender-53).
+
+## Scene interchange Batch 5 (2026-12-22)
+
+Batch 5 verifies native animated inherited Alembic visibility/property clocks, explicit v2 mixed zero-part visibility frames, single-frame bounded disk streaming with validated ranges, and genuine 5.3 DCC archive data. On a 64 MiB archive peak process memory fell about 89.6% Windows/82.4% Linux with exact replay hashes. 73/73 Windows and 23/23 Linux CPU fresh-package checks; real native GPU visible/empty/reappearance matched independently staged floor-only reference. Blender exporter hidden-frame timing discrepancy is documented explicitly. All production rows remain open. [Detailed Batch 5 evidence](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-5).
