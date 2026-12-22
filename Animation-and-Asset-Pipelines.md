@@ -25,3 +25,5 @@ For scripted video inserts, separate timing data, camera, animation, narration a
 **Fixture:** same character at rest/wink/talk plus one camera cut, subtitle and audio cue. Verify deterministic random seed or timeline replay, coverage when the head turns, and visual continuity at the cut.
 
 **Sources:** [Khronos glTF 2.0](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html), [OpenTimelineIO](https://opentimelineio.readthedocs.io/en/latest/), [Kiacoder's animation research](https://github.com/kiacoder/black-engine/blob/main/research/30-creative-animation-and-generative-models-2026-12-01.md).
+
+**Batch 4:** [Native GLB/glTF transform motion](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_04.md) samples LINEAR, STEP and CUBICSPLINE CPU poses. Editable rigs, skinning, morphs, visual/cook acceptance remain open.

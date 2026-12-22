@@ -41,3 +41,5 @@ Text was extracted across 308 PDF pages from four documents. For Lumen, the extr
 The original papers remain the source of record; these guides explain and compare them without republishing their figures. The [original research index](https://github.com/kiacoder/black-engine/wiki/Original-Research-Index) remains available alongside the [research and inventions register](https://github.com/kiacoder/black-engine/wiki/Research-and-Inventions).
 
 See the [implementation evidence guide](https://github.com/kiacoder/black-engine/wiki/Implementation-Evidence-Guide) for source-and-fixture walkthroughs and a fresh scoped build.
+
+**Batch 4:** [Native GLB/glTF transform motion](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_04.md) samples LINEAR, STEP and CUBICSPLINE CPU poses. Editable rigs, skinning, morphs, visual/cook acceptance remain open.

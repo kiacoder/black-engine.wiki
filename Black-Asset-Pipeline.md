@@ -11,3 +11,5 @@ The owner selected all 98 format/capability entries for future Black Engine deve
 M0 foundations; M1 core static assets and textures; M2 Blender/OpenUSD/Alembic and animation; M3 legacy and wide image/interchange formats; M4 professional source/CAD bridges; M5 scanning, terrain, special geometry and advanced materials. Batch 1 implements a tested static CPU subset for the first three families; full feature and release gates remain open.
 
 See [material import](https://github.com/kiacoder/black-engine/wiki/Material-Import-Checklist), [textures](https://github.com/kiacoder/black-engine/wiki/Textures-and-Sampling), [animation and pipelines](https://github.com/kiacoder/black-engine/wiki/Animation-and-Asset-Pipelines), [AI Creator](https://github.com/kiacoder/black-engine/wiki/AI-Creator-Research), and [v1 gates](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ENGINE_V1_RELEASE_GATES.md).
+
+**Batch 4:** [Native GLB/glTF transform motion](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_04.md) samples LINEAR, STEP and CUBICSPLINE CPU poses. Editable rigs, skinning, morphs, visual/cook acceptance remain open.

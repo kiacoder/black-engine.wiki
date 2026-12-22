@@ -9,3 +9,5 @@
 Existing static PBR limits remain. FBX uses pinned, vendored ufbx 0.23.1, with no external file loads, one mesh/instance and one untextured material. OBJ can retain multiple material slots on the CPU but classic rendering is single-material. This does not imply full animation/scene import, GPU visual matching, editor or offline cooked launch.
 
 [Black Asset Pipeline](https://github.com/kiacoder/black-engine/wiki/Black-Asset-Pipeline) | [Material Import Checklist](https://github.com/kiacoder/black-engine/wiki/Material-Import-Checklist)
+
+**Batch 4:** [Native GLB/glTF transform motion](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_04.md) samples LINEAR, STEP and CUBICSPLINE CPU poses. Editable rigs, skinning, morphs, visual/cook acceptance remain open.

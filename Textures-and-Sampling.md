@@ -29,3 +29,5 @@ Trace pixel addresses with [the row-stride lab](https://github.com/kiacoder/blac
 Compare explicit atlas borders and hardware sparse mappings in [Virtual textures](https://github.com/kiacoder/black-engine/wiki/Virtual-Texturing-Research-Guide).
 
 Use the [alpha-aware mip lab](https://github.com/kiacoder/black-engine/wiki/Lab-Alpha-Aware-Mipmaps) to reproduce an edge color leak.
+
+**Batch 4:** [Native GLB/glTF transform motion](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_04.md) samples LINEAR, STEP and CUBICSPLINE CPU poses. Editable rigs, skinning, morphs, visual/cook acceptance remain open.
