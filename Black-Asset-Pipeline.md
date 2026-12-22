@@ -20,4 +20,8 @@ See [material import](https://github.com/kiacoder/black-engine/wiki/Material-Imp
 
 **Batch 7:** [GPU-resident animation, state graph, root translation, morph and crowd qualification](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_07.md). Direct native flat preview, portable CPU fallback and actual proof; full Scene/PBR, editable animation, full file-format and physical Linux GPU qualification remain open.
 
-**Batch 8:** [Scene GPU PBR animation and format fidelity](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_08.md). [Batch 9 production acceptance](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_09_PLAN.md) remains planned; no universal format conformance claim.
+**Batch 8:** [Scene GPU PBR animation and format fidelity](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_08.md). [Batch 9 production acceptance](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_09_PLAN.md) is qualified for the bounded runtime profile below; broader acceptance remains open; no universal format conformance claim.
+
+## Batch 9 asset runtime qualification (2026-12-22)
+
+Native cooked .bchar static/animated assets, BSX v3 eight-influence storage, native Win32 character inspector, per-actor GPU residency lifecycle and licensed interchange corpus now have scoped acceptance evidence. The 11-asset offline Windows package passed 46/46 entry checks on RTX 4060 Vulkan/Direct3D 12 CPU/GPU paths; the identical cooked assets passed Linux CPU playback. Full format conformance, arbitrary source curves, full rig/mesh authoring, advanced animated render modes, clean-machine packaging and physical Linux graphics remain open. BAP-F001/F002/F003 are not marked fully complete. See [Batch 9 evidence](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_09.md).
