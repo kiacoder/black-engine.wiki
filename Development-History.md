@@ -9,3 +9,5 @@ The [complete development history](https://github.com/kiacoder/black-engine/blob
 [Archived handoffs](https://github.com/kiacoder/black-engine/blob/main/docs/archive/INDEX.md) | [Current status](https://github.com/kiacoder/black-engine/blob/main/docs/CURRENT_STATUS.md) | [Release gates](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ENGINE_V1_RELEASE_GATES.md)
 
 **Batch 7:** [GPU-resident animation, state graph, root translation, morph and crowd qualification](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_07.md). Direct native flat preview, portable CPU fallback and actual proof; full Scene/PBR, editable animation, full file-format and physical Linux GPU qualification remain open.
+
+**Batch 8:** [Scene GPU PBR animation and format fidelity](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_08.md). [Batch 9 production acceptance](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_09_PLAN.md) remains planned; no universal format conformance claim.

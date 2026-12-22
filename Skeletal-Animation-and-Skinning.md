@@ -17,3 +17,9 @@ The first native GLB/glTF CPU skin lane can deform a genuine authored rig from n
 ![Native CPU/GPU animation evidence](https://raw.githubusercontent.com/kiacoder/black-engine/main/docs/media/animation-batch7-native-proof.png)
 
 [Technical evidence, limits and launch instructions](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_07.md). Native D3D12/Vulkan compute-to-vertex skinning and morph rendering, CPU fallback, local TRS crossfades, root translation extraction and actual 32-character previews. All 24 matched CPU/GPU silhouettes have 100% foreground overlap. 24/24 portable tests on Windows and Linux each; four physical GPU test cases, 26 preview runs and eight native scale cases. Full Scene/PBR/editor/cooked game and physical Linux GPU remain open.
+
+## Batch 8: Native Scene PBR animation and format fidelity
+
+![Native Scene PBR CPU/GPU comparison](https://raw.githubusercontent.com/kiacoder/black-engine/main/docs/media/animation-batch8-pbr-proof.png)
+
+[Technical evidence](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_08.md) | [Batch 9 acceptance plan](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_INTERCHANGE_BATCH_09_PLAN.md). Eight-weight skin/morph compute feeds real native Scene PBR lighting and shadow streams on hardware D3D12/Vulkan. FBX textured rigs and standalone/combined blendshape, glTF mesh quantization subset, OBJ normal map and mirrored tangents. 58 portable tests, 11 native tests, 20 imported render proofs; 18/30 screenshot pairs bit-identical. Advanced render modes, editor/cook and physical Linux GPU remain open.
