@@ -89,3 +89,7 @@ Local Windows static CRT release package contains native runtime executables, fo
 4. Production isolation/resource cancel, clean runtime install outside dev machine, physical Linux graphical renderer and GPU testing, additional independent corpus and failure recovery under load. Keep BAP-F004/F005/F006 unchecked until the owner-approved declared production profile has passed required gates; no universal conformance claim.
 
 Batch 1 proves concrete real assets from all six requested extensions (four USD variants plus .blend and .abc) and their cooked runtime route, not all features of those formats.
+
+## Scene interchange Batch 2 (2026-12-22)
+
+Expanded confined USD composition/layer-only USDZ, packed PBR and mixed rigid/skinned Blender scenes, concave Alembic face partitions and sequential cook, stable-slot cache interpolation. 36/36 selected engine regressions each OS, 26/26 Windows and 7/7 Linux CPU fresh-package checks; native Windows Vulkan/D3D12 raster proof. All three production rows remain open. [Detailed results](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-2) | [Production acceptance matrix](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Production-Gates).

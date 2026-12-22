@@ -56,3 +56,7 @@ Imported stable identities, existing-rig key/weight/morph edit controls and offl
 ## Scene interchange geometry cache Batch 1 (2026-12-22)
 
 BAP-F004 OpenUSD (.usd/.usda/.usdc/.usdz) has a working explicit pinned SDK bridge, F005 Blender (.blend) a trusted-local pinned Blender GLB-to-native cook bridge, and F006 Alembic (.abc) a working optional native C++ Ogawa SDK importer including changing topology. Shared .bgcache exact authored sample/previous-sample hold runtime, source-free Windows and Linux CPU packages; actual native Windows Vulkan and D3D12 ordinary PBR captures. Windows 18/18 fresh-package entry checks and Linux 5/5 passed locally. Full-format, Linux host Blender, native Linux graphical and production isolation/large streaming gates remain open; the three roadmap rows stay unchecked. [Technical evidence](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_SCENE_INTERCHANGE_BATCH_01.md).
+
+## Scene interchange Batch 2 (2026-12-22)
+
+Expanded confined USD composition/layer-only USDZ, packed PBR and mixed rigid/skinned Blender scenes, concave Alembic face partitions and sequential cook, stable-slot cache interpolation. 36/36 selected engine regressions each OS, 26/26 Windows and 7/7 Linux CPU fresh-package checks; native Windows Vulkan/D3D12 raster proof. All three production rows remain open. [Detailed results](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-2) | [Production acceptance matrix](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Production-Gates).
