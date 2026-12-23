@@ -132,3 +132,7 @@ A complete 1,766-cue English caption review of Unreal Sensei's 70-minute tutoria
 ## Measured MCP and Marso benchmark results (2026-12-23)
 
 The controlled Windows benchmark ran four real MCP sessions using identical Blender scripts and reverse order; all exported the same GLB bytes, identical independent editable geometry/animation data, and zero pairwise render pixel differences. Query medians approximately 51-54 ms on both. Official Lab provided 26 negotiated tools and community 13; different scope, not capability ranking. Marso source inventory 34 skills; four reviewed local helpers tested without external provider access, including an observed nonfinite-box validation gap. Production and AI visual generation claims remain unqualified. [Measured report](Blender-MCP-Dual-Benchmark).
+
+## Sensei environment workflow source audit (2026-12-23)
+
+[Research and native Creator acceptance backlog](Sensei-Environment-Workflow): pinned source inventory, scoped scene edits, object-level comparison, geometry/material and kit gates, review convergence, safe worker design and cross-platform playable-environment qualification. Source research only; no external generation was executed and no importer production gate is closed by this work.

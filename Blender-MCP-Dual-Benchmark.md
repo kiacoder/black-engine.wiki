@@ -94,3 +94,7 @@ Cloud model generation, Retexture, I2M PBR, enriched USD minting, community paid
 
 ### Reproduction
 Source pins and the exact local fixture, verifier and benchmark harness are archived in [the benchmark scripts](https://github.com/kiacoder/black-engine/blob/main/docs/benchmarks/blender-mcp-dual/README.md). Protocol uses local user-provided Blender, isolated Python environment and local-only processes. Review all source and dependencies before running; the scripts are research tools, not sandbox boundaries. Current Black Engine import feature and release status unchanged.
+
+## Sensei environment workflow source audit (2026-12-23)
+
+[Research and native Creator acceptance backlog](Sensei-Environment-Workflow): pinned source inventory, scoped scene edits, object-level comparison, geometry/material and kit gates, review convergence, safe worker design and cross-platform playable-environment qualification. Source research only; no external generation was executed and no importer production gate is closed by this work.

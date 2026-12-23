@@ -55,3 +55,4 @@
 - [Scene interchange Batch 12 - mapped USD rigs and corrective inbetweens](Scene-Interchange-Batch-12)
 - [Scene interchange Batch 13 - morph-only and mixed animated scenes](Scene-Interchange-Batch-13)
 - [Blender Lab and community MCP dual benchmark](Blender-MCP-Dual-Benchmark)
+- [Sensei environment workflow audit](Sensei-Environment-Workflow)
