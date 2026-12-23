@@ -47,3 +47,4 @@
 - [Scene Interchange Batch 5](https://github.com/kiacoder/black-engine/wiki/Scene-Interchange-Batch-5)
 - [Scene interchange Batch 6](Scene-Interchange-Batch-6)
 - [Scene interchange Batch 7](Scene-Interchange-Batch-7)
+- [Scene interchange Batch 8](Scene-Interchange-Batch-8)
