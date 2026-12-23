@@ -51,3 +51,4 @@
 - [Scene interchange Batch 9](Scene-Interchange-Batch-9)
 
 - [Scene interchange Batch 10 - editable USD rigs](Scene-Interchange-Batch-10)
+- [Scene interchange Batch 11 - USD normals and blend shapes](Scene-Interchange-Batch-11)
