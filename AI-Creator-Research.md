@@ -120,3 +120,7 @@ The controlled Windows benchmark ran four real MCP sessions using identical Blen
 ## Sensei environment workflow source audit (2026-12-23)
 
 [Research and native Creator acceptance backlog](Sensei-Environment-Workflow): pinned source inventory, scoped scene edits, object-level comparison, geometry/material and kit gates, review convergence, safe worker design and cross-platform playable-environment qualification. Source research only; no external generation was executed and no importer production gate is closed by this work.
+
+## Scene interchange Batch 14 (2026-12-23)
+
+Batch 14 preserves original named USD logical morph drivers and nonzero primary/in-between knots in GLB metadata and backward-readable .bchar v5. Native Win32 inspector edits one logical scalar, resolves the correct signed adjacent knot coefficients, leaves other drivers unchanged, and verifies exact edit/clear/Undo pixel restoration on Vulkan and Direct3D 12. Three Windows/WSL routes passed 63 independent edit comparisons (maximum error 4.68428e-7), 435 original animation samples and registry checks; four native GPU editor runs passed. Older v2/v4 assets reopened; ordinary glTF/FBX direct morph edits unchanged. This supersedes the logical-overlay gap in Batch 13; cross-node/partition synchronization, source curve reauthoring, mapped baked/native parity, broader format semantics, strict Windows, physical Linux hardware GPU and clean release gates remain open. BAP-F004/F005/F006 remain unchecked. [Batch 14 evidence](Scene-Interchange-Batch-14).

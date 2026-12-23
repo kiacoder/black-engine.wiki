@@ -56,3 +56,4 @@
 - [Scene interchange Batch 13 - morph-only and mixed animated scenes](Scene-Interchange-Batch-13)
 - [Blender Lab and community MCP dual benchmark](Blender-MCP-Dual-Benchmark)
 - [Sensei environment workflow audit](Sensei-Environment-Workflow)
+- [Scene interchange Batch 14 - logical USD morph drivers](Scene-Interchange-Batch-14)
