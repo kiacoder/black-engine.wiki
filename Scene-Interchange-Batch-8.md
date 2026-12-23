@@ -75,3 +75,7 @@ Required next work, not a blanket indefinite rewrite: prioritize USD skeletal an
 ## Follow-up
 
 All three Batch 8 hosted workflows passed on cc34aa5. Batch 9 adds explicit LBS-baked USD animation for the two previously refused public rigs while default refusal remains intact. See [Batch 9](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ASSET_SCENE_INTERCHANGE_BATCH_09.md); full native skeletal and other production gates are still open.
+
+## Scene interchange Batch 10 (2026-12-23)
+
+Batch 10 implements explicit native editable OpenUSD classicLinear rigs through the pinned SDK into GLB joint hierarchy/TRS/4-8 influence skinning and native .bchar. Genuine public rigs, Z-up centimeters, eight influences and independent palettes pass native deformation oracles on Windows and WSL bounded/strict; Vulkan/D3D12 GPU skinning and Win32 bone/weight editing, save/reopen, registry reimport/rollback pass. Native blended-affine normal policy differs from SDK-weighted normals; physical Linux GPU, broad source semantics, strict Windows and full editor/release qualification remain open. Blender/Alembic scope is unchanged; BAP-F004/F005/F006 remain unchecked. [Batch 10 evidence](Scene-Interchange-Batch-10).
