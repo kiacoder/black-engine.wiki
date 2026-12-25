@@ -1,5 +1,9 @@
 # Graphics & Rendering Wiki
 
+- [December 24-25 audit repair retrospective](Audit-Repair-Retrospective-2026-12-25)
+- [Project Horizon shared sky playbook](Shared-Sky-Playbook)
+- [Physics experiments](Physics-Experiments)
+
 - [Black Asset Pipeline](Black-Asset-Pipeline)
 - [Camera blocking and native capture](Camera-Blocking-and-Native-Capture)
 - [Scene handoff and capture evidence](Scene-Handoff-and-Capture-Evidence)

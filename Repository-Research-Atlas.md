@@ -1,5 +1,9 @@
 # Repository research atlas
 
+## December 2026 audit lesson
+
+The December audit retired verified duplicate generated shader representations without removing features, kept provenance and exact path/object budget checks, and reconciled current docs with dated history. Distinguish current tree size, historical pack size and measured transfer. [Retrospective](https://github.com/kiacoder/black-engine/blob/main/docs/BLACK_ENGINE_AUDIT_RETROSPECTIVE_2026-12-25.md).
+
 **AI and production workflows:** [AI Creator](AI-Creator-Research) · [Unreal 5.9](Unreal-59-Research-Playbook).
 
 Black Engine's public repository contains literature notes, design proposals, source code and dated evidence. Read them in that order when investigating how a feature evolved. Start with [current public status](https://github.com/kiacoder/black-engine/blob/main/docs/CURRENT_STATUS.md) for the checked-in scope; a historical milestone title alone cannot tell you what is qualified today.
